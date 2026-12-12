@@ -51,4 +51,3 @@ I'm Mohd Zamaan Akhtar, a Computer Science & Engineering undergraduate at MAKAUT
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohd-zamaan-akhtar/) &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://mohd-zamaan-akhtar.netlify.app/) &nbsp;
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/zamaan-akhtar/) &nbsp;
-
