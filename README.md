@@ -1,53 +1,94 @@
-![banner](https://raw.githubusercontent.com/zamaanakhtar/zamaan-ai/refs/heads/main/assets/GitHub-Banner.png)
+<!-- =========================================================
+     MOHD ZAMAAN AKHTAR | SYSTEMS & AI ENGINEER PROFILE
+     Repository: https://github.com/zamaan-ai/zamaan-ai
+========================================================== -->
 
-## Hi There! 👨‍💻
-I'm Mohd Zamaan Akhtar, a Computer Science & Engineering undergraduate at MAKAUT
-- Currently building distributed backend systems, Model Context Protocol (MCP) infrastructure, and geospatial radar telemetry engines
-- Profound interest in AI agents, WebGL digital twins, and low-latency systems that ship
+<div align="center">
 
-## 📚 Projects
-| Repository | Link | Description | Awards |
-| --- | --- | --- | --- |
-| [TerraWaltz](https://github.com/zamaan-ai/TerraWaltz) | [Website](https://terra-waltz-orcin.vercel.app) | Dual-band (L/S) SAR fusion & InSAR telemetry engine for NASA-ISRO NISAR | NASA Space Apps 2026 |
-| [Alexa+ MCP Server](https://github.com/zamaan-ai/alexaplus-mcp-server) | [Repo](https://github.com/zamaan-ai/alexaplus-mcp-server) | Official Streamable HTTP/SSE MCP server with 5 autonomous agent tools | Amazon Dev Hackathon 2026 |
-| [TrueForge Coding Agent](https://github.com/zamaan-ai/Trueforge-vscode-Agent) | [Repo](https://github.com/zamaan-ai/Trueforge-vscode-Agent) | Editor-native autonomous AI coding agent for VS Code with MCP tools | / |
-| [DeskSpot-4D](https://github.com/zamaan-ai/DeskSpot-4D) | [Website](https://qcznf5ln82.execute-api.ap-southeast-2.amazonaws.com) | 4D Campus Spatial Digital Twin & Real-Time Seat Tracker (Three.js + AWS) | / |
-| [GD-IPCA PayPal Copilot](https://github.com/zamaan-ai/gd-ipca-paypal-copilot) | [Repo](https://github.com/zamaan-ai/gd-ipca-paypal-copilot) | Goal-Driven Intent-to-Portfolio Compiler with 5,000-path Monte Carlo engine | / |
-| [BlindSpot-Hunter](https://github.com/zamaan-ai/BlindSpot-Hunter) | [Repo](https://github.com/zamaan-ai/BlindSpot-Hunter) | Causal perception forensics & adaptive failure-boundary discovery for VLMs | / |
-| [BlockLand](https://github.com/zamaan-ai/BlockLand) | [Repo](https://github.com/zamaan-ai/BlockLand) | Blockchain-backed land registry monorepo (Next.js, Prisma, Hardhat ERC-721) | / |
-| [ChikitsaKendra AI](https://github.com/zamaan-ai/Chikitsakendra-ai) | [Repo](https://github.com/zamaan-ai/Chikitsakendra-ai) | Zero-trust clinical intake platform with AES-256-GCM PII & WebSocket audio | / |
-| [AI-Code-Verifier](https://github.com/zamaan-ai/AI-Code-Verifier) | [Repo](https://github.com/zamaan-ai/AI-Code-Verifier) | Air-gapped MERN codebase scanner & offline fix verifier (AST → Z3) | / |
-| [RoadGuard](https://github.com/zamaan-ai/RoadGuard) | [Repo](https://github.com/zamaan-ai/RoadGuard) | Municipal road-damage reporting & fleet GPS tracking with live Leaflet map | / |
-| [3D Developer Portfolio](https://github.com/zamaan-ai/zamaan-portfolio) | [Website](https://zamaan-ai.github.io/zamaan-portfolio/) | Immersive 3D portfolio built with Three.js, WebGL & custom GLSL shaders | / |
+<!-- 1. ANIMATED CAPSULE HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:020617,48:0f3d2e,100:0891b2&text=MOHD%20ZAMAAN%20AKHTAR&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=DISTRIBUTED%20SYSTEMS%20%7C%20MCP%20INFRASTRUCTURE%20%7C%20GEOSPATIAL%20AI&descAlignY=59&descSize=14&animation=fadeIn" alt="Mohd Zamaan Akhtar — Systems & AI Engineer" />
 
-## 🏆 Recognitions
-- **National Finalist — Metamorph 2.0:** Top 36 out of 1,600+ competing engineering teams nationwide (Top 2.2%)
-- **NASA Space Apps Challenge 2026:** Architected `TerraWaltz` ("Dancing with the SARs") with 100% test vector verification
-- **Amazon Developer Hackathon 2026:** Designed official Alexa+ Track MCP server with 10/10 automated test suites
-- **Smart India Hackathon (SIH) Nominee:** Institutional round winner; top 5 of 80+ submissions
+<!-- 2. ANIMATED INTRODUCTION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39FF88&center=true&vCenter=true&width=900&lines=CSE+Undergrad+%40+MAKAUT;Distributed+Backend+Systems+%7C+MCP+Servers;NASA+Space+Apps+%26+Amazon+Hackathon+Builder;WebGL+Digital+Twins+%7C+Geospatial+SAR+Telemetry;Building+low-latency+intelligent+systems" alt="Animated introduction" />
 
-## 🎓 Education
-- B.Tech in Computer Science & Engineering @ Maulana Abul Kalam Azad University of Technology (MAKAUT)
+<!-- 3. PROFILE VISITOR COUNTER -->
+<br />
+<img src="https://komarev.com/ghpvc/?username=zamaan-ai&label=PROFILE%20VIEWS&color=16a34a&style=for-the-badge" alt="Profile visitor counter" />
 
-## 🛠 Technologies I Use
-![](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![](https://img.shields.io/badge/Node.js-86BE00?style=for-the-badge&logo=node.js&logoColor=white)
-![](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<!-- 4. CONTACT BADGES -->
+<br /><br />
+<a href="https://github.com/zamaan-ai"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/mohd-zamaan-akhtar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="https://mohd-zamaan-akhtar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://leetcode.com/u/zamaan-akhtar/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:akhtarzamaan997@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-## Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohd-zamaan-akhtar/) &nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://mohd-zamaan-akhtar.netlify.app/) &nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/zamaan-akhtar/) &nbsp;
+</div>
+
+<!-- 5. ABOUT ME -->
+<h2 align="center">ABOUT ME</h2>
+<div align="center">
+Computer Science &amp; Engineering undergraduate at Maulana Abul Kalam Azad University of Technology (MAKAUT).
+
+I build distributed backend systems, Model Context Protocol (MCP) infrastructure, and geospatial radar telemetry engines. My work spans autonomous coding agents, WebGL 3D digital twins, and zero-trust full-stack architectures.
+
+National Finalist at Metamorph 2.0 (Top 2.2% of 1,600+ teams), NASA Space Apps Challenge 2026 builder (`TerraWaltz`), and Amazon Developer Hackathon 2026 Alexa+ MCP Track builder.
+</div>
+
+<!-- 6. TECHNICAL SKILLS -->
+<h2 align="center">TECHNICAL SKILLS</h2>
+
+<h3 align="center">AI AGENTS, MCP &amp; PROTOCOLS</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Model%20Context%20Protocol-0F766E?style=flat-square" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Autonomous%20Agents-166534?style=flat-square" alt="Autonomous Agents" />
+  <img src="https://img.shields.io/badge/Gemini%20AI-1D4ED8?style=flat-square" alt="Gemini AI" />
+  <img src="https://img.shields.io/badge/SAR%20%2F%20InSAR-0E7490?style=flat-square" alt="SAR / InSAR" />
+  <img src="https://img.shields.io/badge/Monte%20Carlo%20Simulation-6D28D9?style=flat-square" alt="Monte Carlo Simulation" />
+  <img src="https://img.shields.io/badge/AES--256--GCM%20Zero--Trust-334155?style=flat-square" alt="AES-256-GCM Zero-Trust" />
+  <img src="https://img.shields.io/badge/Hardhat%20ERC--721-475569?style=flat-square" alt="Hardhat ERC-721" />
+</p>
+
+<h3 align="center">FRONTEND, 3D &amp; GRAPHICS</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,threejs,tailwind,html,css&theme=dark" alt="Frontend and 3D tools" />
+  <br />
+  <img src="https://img.shields.io/badge/WebGL%20%2F%20GLSL-0F766E?style=flat-square" alt="WebGL / GLSL" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+</p>
+
+<h3 align="center">BACKEND, DATABASES &amp; CLOUD</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,redis,mysql,prisma,firebase,aws,docker&theme=dark" alt="Backend, databases and cloud" />
+  <br />
+  <img src="https://img.shields.io/badge/WebSockets-155E75?style=flat-square" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/REST%20APIs-0F766E?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Streamable%20HTTP%2FSSE-1D4ED8?style=flat-square" alt="Streamable HTTP/SSE" />
+</p>
+
+<h3 align="center">LANGUAGES &amp; DEVELOPER TOOLS</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,java,solidity,bash,git,github,vscode,linux,postman&theme=dark" alt="Languages and developer tools" />
+</p>
+
+<!-- 7. GITHUB STATISTICS -->
+<h2 align="center">GITHUB STATISTICS</h2>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zamaan-ai&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zamaan-ai&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</div>
+
+<!-- 8. CURRENTLY BUILDING -->
+<h2 align="center">CURRENTLY BUILDING &amp; EXPLORING</h2>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2400&pause=700&color=22D3EE&center=true&vCenter=true&width=850&lines=Building+MCP+Servers+%26+Agent+Tooling;Engineering+WebGL+Spatial+Digital+Twins;Exploring+Dual-Band+SAR+Telemetry;Scaling+Distributed+Backend+Systems;Solving+Algorithms+%26+Low-Latency+Problems" alt="Currently building animated text" />
+</div>
+
+<!-- 9. ANIMATED FOOTER -->
+<div align="center">
+  <h3>Let's build something that scales.</h3>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,52:0f3d2e,100:020617&height=145&section=footer&text=KEEP%20BUILDING%20%E2%80%A2%20KEEP%20SHIPPING&fontSize=22&fontColor=ffffff&animation=fadeIn&fontAlignY=66" alt="Keep building, keep shipping" />
+  <sub>Distributed Systems · MCP Infrastructure · Geospatial AI · Full-Stack Engineering</sub>
+</div>
+
+<!-- END OF PROFILE README -->
